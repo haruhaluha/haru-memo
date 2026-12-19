@@ -14,9 +14,9 @@ haru memo 是「踢踢小鱼」做的 Mac 桌面小手帐：一个 App、一组�
 
 ```bash
 mkdir -p ~/Downloads/haru-memo && cd ~/Downloads/haru-memo
-curl -L -o haru-memo.zip https://github.com/haruhaluha/haru-memo/releases/latest/download/haru-memo.zip
+curl -L --retry 3 -o haru-memo.zip https://github.com/haruhaluha/haru-memo/releases/latest/download/haru-memo.zip
 ditto -x -k haru-memo.zip app
-get(){ curl -fL --create-dirs -o "$1" "https://raw.githubusercontent.com/haruhaluha/haru-memo/main/$(osascript -l JavaScript -e 'function run(a){return encodeURI(a[0])}' "$1")"; }
+get(){ curl -fL --retry 3 --create-dirs -o "$1" "https://raw.githubusercontent.com/haruhaluha/haru-memo/main/$(osascript -l JavaScript -e 'function run(a){return encodeURI(a[0])}' "$1")"; }
 ```
 
 `get` 是用来单独下载仓库里一个文件的，比如 `get "icons/咖啡杯.png"`，会存到 `~/Downloads/haru-memo/` 下的同名位置。壁纸和图标不用全下，用到哪个下哪个。如果你每条命令都是新开的终端，用 `get` 之前把定义它的那一行和 `cd` 再贴一遍。GitHub 下载可能慢，耐心等。
