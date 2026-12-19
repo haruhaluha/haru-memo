@@ -18,7 +18,7 @@
 
 不想自己动手的话，可以把这个仓库的链接发给你的 AI 助手，让它先读 [给 AI 读我.md](给%20AI%20读我.md)，照着一步步帮你装。
 
-配套的手绘图标在 [icons/](icons/)，壁纸在 wallpapers/，四套桌面摆好的样子在 [previews/](previews/)。Releases 里还有一个 `haru memo.dmg`，双击打开后把 haru memo 拖进「应用程序」就装好了。
+配套的手绘图标在 [icons/](icons/)，壁纸在 wallpapers/，四套桌面摆好的样子在 [previews/](previews/)。Releases 里还有一个 `haru-memo.dmg`，双击打开后把 haru memo 拖进「应用程序」就装好了。
 
 ## 把小组件放上桌面
 
